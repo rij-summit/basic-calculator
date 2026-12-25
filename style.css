@@ -1,0 +1,41 @@
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Calculator container */
+.calculator {
+    background-color: #333;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+}
+
+/* Display */
+#display {
+    width: 100%;
+    height: 50px;
+    margin-bottom: 15px;
+    font-size: 24px;
+    text-align: right;
+    box-sizing: border-box;
+}
+
+/* Calculator buttons */
+.calculator input[type="button"] {
+    width: 40px;
+    height: 50px;
+    margin: 3px;
+    font-size: 18px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+}

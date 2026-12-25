@@ -8,7 +8,11 @@ function appendNumber(number) {
 }
 
 function clearField(){
+    let display = document.getElementById("display");
     display.value = "";
+    
+    firstNum = null;
+    selectedOp = null;
 }
 
 function appendSign(operator){
